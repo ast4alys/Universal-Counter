@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="54"
+    android:viewportHeight="54">
+    <group
+        android:translateX="-27"
+        android:translateY="-27">
+        <path
+            android:fillColor="@color/widget_abacus"
+            android:pathData="M32,43 H76 A2.5,2.5 0 0,1 76,48 H32 A2.5,2.5 0 0,1 32,43 Z M32,60 H76 A2.5,2.5 0 0,1 76,65 H32 A2.5,2.5 0 0,1 32,60 Z M41,37 H45 Q49,37 49,41 V50 Q49,54 45,54 H41 Q37,54 37,50 V41 Q37,37 41,37 Z M63,54 H67 Q71,54 71,58 V67 Q71,71 67,71 H63 Q59,71 59,67 V58 Q59,54 63,54 Z" />
+    </group>
+</vector>
